@@ -1,8 +1,8 @@
-f"""# 🌿 Proyek Klasifikasi Penyakit Tanaman (Plant Disease Classification)
+# Proyek Klasifikasi Penyakit Tanaman (Plant Disease Classification)
 
 Proyek ini adalah submission akhir untuk kelas Machine Learning (Penerapan Image Classification). Model ini dirancang menggunakan **Convolutional Neural Network (CNN)** untuk mendeteksi jenis penyakit pada tanaman berdasarkan citra daun.
 
-## 📊 Ringkasan Proyek
+## Ringkasan Proyek
 - **Dataset:** PlantVillage (Kaggle)
 - **Jumlah Kelas:** {num_classes} Kelas ({class_list_str})
 - **Total Gambar:** >10.000 Gambar
@@ -11,7 +11,7 @@ Proyek ini adalah submission akhir untuk kelas Machine Learning (Penerapan Image
 
 ---
 
-## 📂 Struktur Folder Submission
+## Struktur Folder Submission
 
 Berikut adalah isi dari paket submission ini:
 
@@ -25,7 +25,7 @@ Berikut adalah isi dari paket submission ini:
 
 ---
 
-## 🛠️ Cara Menjalankan Proyek (Training Ulang)
+## Cara Menjalankan Proyek (Training Ulang)
 
 Jika Anda ingin melatih ulang model menggunakan `notebook.ipynb`:
 
@@ -48,7 +48,7 @@ Jika Anda ingin melatih ulang model menggunakan `notebook.ipynb`:
 
 ---
 
-## 📱 Panduan Penggunaan Model (Inference)
+## Panduan Penggunaan Model (Inference)
 
 Model yang telah dilatih dapat digunakan di berbagai platform:
 
