@@ -1,0 +1,6 @@
+tensorflow==2.19.0
+tensorflowjs
+numpy==2.0.2
+matplotlib==3.10.0
+pillow==11.3.0
+split-folders==0.5.1
